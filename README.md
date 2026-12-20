@@ -6,6 +6,5 @@ I like a good story, regardless of the medium.
 The rest is somewhere in my repositories.
 
 
-_All men must code_
-
-_Winter is compiling_
+_All men must code_.
+_Winter is compiling_.
