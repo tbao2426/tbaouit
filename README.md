@@ -1,5 +1,6 @@
-## Hi there 👋
-- I'm Thai Bao
-- Student at UIT - HCM Vietnam National University
-- Major in Computer Science
+## Hey, I'm Bao.
 
+Games, cinema, and literature — three ways to experience a thousand lives.
+
+I like a good story, regardless of the medium.
+The rest is somewhere in my repositories.
